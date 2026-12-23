@@ -147,7 +147,7 @@ function cardHtml(c, o = {}) {
     <div class="mc-head"><span class="mc-ico">${slotIco(c.slot)}</span><b>${esc(name)}</b><span class="mc-code">${esc(c.code)}</span></div>
     <div class="mc-body">${c.media ? mediaHtml(c.media) : ''}${c.text ? `<div class="mc-text">${rich(c.text)}</div>` : ''}</div>
     ${mystery ? `<div class="mc-veil">${icon('eye')} Chạm để giải mã</div>` : ''}
-    ${c.golden ? `<div class="mc-gold">${icon('star')} Bộ ba vàng</div>` : ''}</div>`;
+    ${c.golden ? `<div class="mc-gold">${icon('star')} Bộ ba vàng ×1,5</div>` : ''}</div>`;
 }
 const slotIco = (s) => `<svg viewBox="0 0 24 24" class="ico">${['<path d="M9 9a3 3 0 1 1 4 2.8c-.7.3-1 .9-1 1.6V15M12 18.5v.01" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round"/>', '<circle cx="8" cy="9" r="4" stroke="currentColor" stroke-width="2.2" fill="none"/><path d="M11 12l8 8M15 16l2-2M17.5 18.5l1.5-1.5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>', '<path d="M8.5 14.5a5.5 5.5 0 1 1 7 0c-.6.5-1 1.2-1 2V17h-5v-.5c0-.8-.4-1.5-1-2zM10 20h4" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round"/>'][s] || ''}</svg>`;
 

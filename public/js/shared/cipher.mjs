@@ -50,7 +50,7 @@ export const TWISTS = {
   mystery: { name: 'Mảnh ghép bí ẩn', desc: 'Một số thẻ là hình ảnh hoặc đoạn mã – hãy giải mã thật kỹ!' },
   noise: { name: 'Nhiễu tín hiệu', desc: 'Có thẻ gây nhiễu trông rất hợp lý. Hãy phân biệt bằng kiến thức!' },
   shuffle: { name: 'Thẻ đảo vị trí', desc: 'Hologram chập chờn: danh sách thẻ sẽ đổi chỗ giữa chừng.' },
-  golden: { name: 'Bộ ba đặc biệt', desc: 'Mỗi cụm có một bộ ba vàng – tìm ra để mở khóa mảnh ghép đặc biệt!' },
+  golden: { name: 'Bộ ba đặc biệt', desc: 'Mỗi cụm có một bộ ba vàng – tìm ra để mở khóa mảnh ghép đặc biệt và nhận ×1,5 điểm!' },
 };
 // Lên lịch tình huống cho các vòng: vòng đầu dễ, vòng cuối luôn có bộ ba đặc biệt.
 export function planTwists(rounds, seed, { hasMystery = false, noise = true } = {}) {

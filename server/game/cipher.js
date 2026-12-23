@@ -332,7 +332,7 @@ class CipherRoom {
     const st = this.statOf(mine.ti); st.attempts++;
     let points = 0, speed = 0;
     if (correct) {
-      points = tri.points * C.attemptFactor(rs.attempts);
+      points = tri.points * C.attemptFactor(rs.attempts) * (mine.golden ? 1.5 : 1); // bộ ba vàng: ×1,5 điểm
       if (this.settings.speedBonus) speed = Math.round(tri.points * 0.2 * clamp((rd.huntUntil - t) / (rd.huntUntil - rd.huntStart), 0, 1));
       rs.correct = true; rs.points = Math.round(points + speed); rs.at = t;
       p.knowledge += points + speed; p.correct++; p.streak++; p.bestStreak = Math.max(p.bestStreak, p.streak); p.ratios.push(r2(C.attemptFactor(rs.attempts)));
